@@ -62,6 +62,8 @@ if __name__ == "__main__":
     manifest = []
     for s in SEQUENCES:
         for i, e in enumerate(s["emails"]):
+            if s["key"] == "design" and i == 0:
+                continue  # design_0.html comes from quizmail.py (the full quiz result)
             fn = f'/home/claude/emails/html/{s["key"]}_{i}.html'
             open(fn, "w").write(page(e, e["preview"]))
             manifest.append({"seq": s["key"], "i": i, "file": fn, "subject": e["subject"], "name": f'{s["name"]} {i}: {e["subject"]}'[:100]})
