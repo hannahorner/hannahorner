@@ -1,0 +1,59 @@
+{
+ "T": {
+  "Manifesting Generator": {
+   "tag": "Built to respond, then move fast",
+   "why": "Your plans never stick because they were never meant to stay the same. You see the shortcut, skip the steps you don't need and get there anyway. The trouble starts when you say yes with your HEAD. Then you drag yourself through things your gut said no to weeks ago, and everyone calls it a discipline problem. It isn't.",
+   "day": "Let things come to you, then respond: an idea, a request, a message. If your gut lights up, go all in and go fast. Tell the people it affects before you take off, one sentence is enough. Several things at once is fine. Pivoting is fine. Not finishing what stopped lighting you up is fine. Work in bursts, and stop when the energy is spent.",
+   "str": "Wait to respond, then inform",
+   "off": "Frustration and anger",
+   "on": "Satisfaction and peace"
+  },
+  "Generator": {
+   "tag": "Built for mastery",
+   "why": "You were never built to chase. When you push things into happening by force, you end up stuck in the frustration of a life you said yes to with your head. Your power comes from what you respond to, and from going deep on it until you're the one people come to.",
+   "day": "Let life bring things to you, then check your gut: \"uh-huh\" or \"uh-uh\". Go all in on the uh-huhs. Use your energy fully every day on work you love, and you sleep like a rock. Quit the \"shoulds\" one at a time.",
+   "str": "Wait to respond",
+   "off": "Frustration",
+   "on": "Satisfaction"
+  },
+  "Projector": {
+   "tag": "Built to guide",
+   "why": "You see how people and systems could work better, often before anyone else notices a problem. Burnout comes from trying to keep up with the people around you, and bitterness from offering your gift before anyone asked for it. That was never a you problem.",
+   "day": "Wait for the invitation for the big things: the client, the role, the relationship. Work in focused bursts on the people who recognize you, then rest before you're exhausted, not after. Rest is how your gift stays sharp.",
+   "str": "Wait for the invitation",
+   "off": "Bitterness",
+   "on": "Success"
+  },
+  "Manifestor": {
+   "tag": "Built to start things",
+   "why": "You get an urge and you make it happen, without waiting for permission. The pushback you keep hitting isn't because you're too much. It's because the people around you were caught by surprise.",
+   "day": "Before you act, inform: \"I'm doing this.\" Not asking, telling. Watch the resistance melt. Work in big bursts when the urge is there, then rest properly until the next one comes.",
+   "str": "Inform before you act",
+   "off": "Anger",
+   "on": "Peace"
+  },
+  "Reflector": {
+   "tag": "Built to reflect",
+   "why": "You take in everything: the people, the room, the mood of a whole place. Feeling different on different days isn't inconsistency, it's the design. Disappointment comes from being rushed into decisions and from staying in places that don't feel right.",
+   "day": "Choose your environment like your life depends on it, because your energy does. Give big decisions time, about a month, and talk them through with people you trust to hear yourself think.",
+   "str": "Wait about a month (a lunar cycle) for big decisions",
+   "off": "Disappointment",
+   "on": "Surprise and delight"
+  }
+ },
+ "AU": {
+  "Emotional": "Never decide at the high or the low. Ride the wave: sleep on it, sometimes more than once. Your clarity comes over time, not in the moment, and when it comes it's calm.",
+  "Sacral": "Your gut answers in the moment with a sound, uh-huh or uh-uh. Ask yourself yes or no questions out loud and listen to your body before your head joins in.",
+  "Splenic": "A quiet, instant knowing that only speaks once. Trust the first hit. It won't repeat itself.",
+  "Ego": "Ask: do I actually WANT this, and will I put my heart into it? If your willpower isn't in it, it's a no.",
+  "Self-Projected": "Talk it out and listen to what you say. Your truth shows up in your own voice.",
+  "Mental (outer authority)": "Talk it through with a few people you trust, in places that feel right. You're not asking for their advice, you're hearing yourself think.",
+  "Lunar": "Give big decisions about a month and notice how they feel on different days."
+ },
+ "STUCK": [
+  "In your business: build it around how YOU are built, not how the guru on Instagram is built. The strategy above is your sales strategy too.",
+  "In your body and energy: your energy follows your design. When you run it the way you're built, the 3 pm crash and the 3 AM replay get a whole lot quieter.",
+  "On your big decision: use your authority above, not your list of pros and cons. Your head is brilliant at many things. Deciding isn't one of them.",
+  "Everywhere? Start with one thing: the next decision you have to make, made your way. Then the next one."
+ ]
+}
