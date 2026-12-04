@@ -300,6 +300,14 @@ section[style*="--blush"]{background:var(--aqua)!important}
 .ba figcaption span{display:table;white-space:nowrap;font:700 11px 'Space Mono',monospace;letter-spacing:2px;text-transform:uppercase;padding:6px 10px;margin-bottom:8px;border-radius:999px;background:var(--cream);color:var(--ink);text-shadow:none}
 .ba-a figcaption span{background:var(--butter)}
 @media (max-width:700px){.ba{min-height:440px}.ba figcaption span{font-size:9px;letter-spacing:1px}}
+
+/* hero name scrolls behind her (Dec 4) */
+.giant{display:block;width:100%;font-size:clamp(88px,15vw,230px);margin:3vh 0 0;overflow:hidden}
+.nm{white-space:nowrap;overflow:hidden;line-height:.95}
+.nm-track{display:inline-flex;gap:.35em;animation:mq 40s linear infinite}
+.nm.r2 .nm-track{animation-direction:reverse;animation-duration:48s;font-style:italic;color:var(--pink)}
+.nm .st{font-size:.35em;align-self:center;color:var(--butter)}
+.hero-photo{width:min(78vw,520px);margin-top:calc(clamp(88px,15vw,230px) * -.55)}
 </style>
 </head>
 <body>
@@ -321,8 +329,8 @@ section[style*="--blush"]{background:var(--aqua)!important}
 
 <!-- HERO -->
 <section id="top" class="pop-hero">
-  <h1 class="giant" aria-label="Hanna Horner"><span class="l1">Hanna</span><span class="l2">Horner</span></h1>
-  <div class="hero-photo"><img src="../images/cut/hero-sweater.webp" alt="Hanna smiling in her brown sweater"><svg class="sticker" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><circle cx="100" cy="100" r="98" fill="#F5DC86"/><text font-family="Space Mono,monospace" font-size="14" font-weight="700" fill="#3A2A2C"><textPath href="#cp" textLength="440" lengthAdjust="spacing">GET OUT OF YOUR OWN WAY ✦ SINCE 1999 ✦</textPath></text><text x="100" y="114" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="46" font-style="italic" fill="#3A2A2C">H</text></svg></div>
+  <h1 class="giant" aria-label="Hanna Horner"><div class="nm r1"><div class="nm-track"><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span></div></div><div class="nm r2"><div class="nm-track"><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span><span>Hanna Horner</span><span class="st">✦</span></div></div></h1>
+  <div class="hero-photo"><img src="../images/cut/hero-bookshelf.webp" alt="Hanna smiling in her brown sweater"><svg class="sticker" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><circle cx="100" cy="100" r="98" fill="#F5DC86"/><text font-family="Space Mono,monospace" font-size="14" font-weight="700" fill="#3A2A2C"><textPath href="#cp" textLength="440" lengthAdjust="spacing">GET OUT OF YOUR OWN WAY ✦ SINCE 1999 ✦</textPath></text><text x="100" y="114" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="46" font-style="italic" fill="#3A2A2C">H</text></svg></div>
 </section>
 
 <section class="statement">
