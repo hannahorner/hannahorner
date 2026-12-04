@@ -25,6 +25,7 @@ PAGES = {
   "clear/": ("event", {"name": "CLEAR 2026: free live group hypnosis", "start": "2026-12-28T12:00:00-07:00", "end": "2026-12-28T13:00:00-07:00"}),
   "notebook/": ("blog", {}),
   "notebook/your-week-by-design/": ("post", {"date": "2026-12-04", "image": SITE + "/notebook/your-week-by-design/img/og.jpg"}),
+  "notebook/built-between-dog-walks/": ("post", {"date": "2026-12-04", "desc": "Happy dogs at 5 am, a walk without my phone, a Danish deli and a new vacuum. Meanwhile my Claude built my whole website. Here is the day."}),
   "notebook/road-to-vegas/": ("post", {"date": "2026-12-04"}),
   "notebook/the-brain/": ("post", {"date": "2026-12-03"}),
   "made-with-claude/": ("about", {}),
