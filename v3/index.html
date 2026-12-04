@@ -179,8 +179,8 @@ header.nav nav a:hover{color:#fff}
 .giant{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;color:var(--cream);line-height:.78;text-align:center;font-size:clamp(110px,24vw,380px);letter-spacing:-.02em;margin:2vh 0 0;display:flex;flex-direction:column;pointer-events:none}
 .giant .l2{font-style:italic;color:var(--pink)}
 .hero-photo{position:relative;width:min(70vw,440px);margin-top:calc(clamp(110px,24vw,380px) * -.62)}
-.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:999px 999px 0 0;box-shadow:0 -20px 60px rgba(43,31,33,.25)}
-.sticker{position:absolute;width:clamp(96px,14vw,150px);right:-12%;top:8%;animation:spin 16s linear infinite;filter:drop-shadow(0 8px 18px rgba(43,31,33,.25))}
+.hero-photo img{width:100%;height:auto;display:block;filter:drop-shadow(0 -6px 40px rgba(43,31,33,.28))}
+.sticker{position:absolute;width:clamp(96px,14vw,150px);right:-14%;top:22%;animation:spin 16s linear infinite;filter:drop-shadow(0 8px 18px rgba(43,31,33,.25))}
 @keyframes spin{to{transform:rotate(360deg)}}
 /* statement */
 .statement{background:var(--ink);color:var(--cream);padding:110px 0}
@@ -254,6 +254,26 @@ section[style*="--blush"]{background:var(--aqua)!important}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.mq-track,.sticker{animation:none}.reveal{opacity:1;transform:none}}
+
+/* cutouts on colour (Dec 4) */
+.tile.cut{display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}
+.tile.cut img{height:90%;width:auto;max-width:92%;object-fit:contain;transition:transform .5s ease;transform-origin:bottom center}
+.tile.cut:hover img{transform:scale(1.05) rotate(-1deg)}
+.tile.cut.pink{background:var(--pink)}.tile.cut.terra{background:var(--terra)}.tile.cut.butter{background:var(--butter)}.tile.cut.aqua{background:var(--aqua)}
+.tile.cut::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.28);bottom:12%;left:15%}
+.tile.cut img{position:relative}
+@media (max-width:700px){.tile.cut{aspect-ratio:1/1}}
+/* still in perimenopause band */
+.proof{background:var(--ink);color:var(--cream);overflow:hidden}
+.proof .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:stretch}
+.proof .ph img{width:100%;height:100%;object-fit:cover;min-height:520px}
+.proof .tx{padding:80px 48px;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.proof .big2{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(64px,9vw,140px);line-height:.88}
+.proof .big2 span{color:var(--butter)}
+.proof p.lead{color:#E6DAD4;max-width:30em;font-size:17px}
+.racestrip{background:var(--terra);overflow:hidden;padding:26px 0}
+.racestrip .mq-track{gap:18px;padding:0;animation-duration:45s}
+.racestrip img{height:clamp(200px,26vw,320px);width:auto;border-radius:16px;border:6px solid var(--cream);transform:rotate(var(--r,0deg))}
 </style>
 </head>
 <body>
@@ -276,7 +296,7 @@ section[style*="--blush"]{background:var(--aqua)!important}
 <!-- HERO -->
 <section id="top" class="pop-hero">
   <h1 class="giant" aria-label="Hanna Horner"><span class="l1">Hanna</span><span class="l2">Horner</span></h1>
-  <div class="hero-photo"><img src="../images/7dac6b28456429fdd2409ed78116be44.jpg" alt="Hanna smiling in her brown sweater"><svg class="sticker" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><circle cx="100" cy="100" r="98" fill="#F5DC86"/><text font-family="Space Mono,monospace" font-size="14" font-weight="700" fill="#3A2A2C"><textPath href="#cp" textLength="440" lengthAdjust="spacing">GET OUT OF YOUR OWN WAY ✦ SINCE 1999 ✦</textPath></text><text x="100" y="114" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="46" font-style="italic" fill="#3A2A2C">H</text></svg></div>
+  <div class="hero-photo"><img src="../images/cut/hero-sweater.webp" alt="Hanna smiling in her brown sweater"><svg class="sticker" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><circle cx="100" cy="100" r="98" fill="#F5DC86"/><text font-family="Space Mono,monospace" font-size="14" font-weight="700" fill="#3A2A2C"><textPath href="#cp" textLength="440" lengthAdjust="spacing">GET OUT OF YOUR OWN WAY ✦ SINCE 1999 ✦</textPath></text><text x="100" y="114" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="46" font-style="italic" fill="#3A2A2C">H</text></svg></div>
 </section>
 
 <section class="statement">
@@ -318,9 +338,23 @@ section[style*="--blush"]{background:var(--aqua)!important}
     <p class="ghost-h reveal" aria-hidden="true">Free stuff</p>
     <h2 class="sr">Freebies</h2>
     <p class="eyebrow center reveal">For your mind, your business and your body</p>
-    <div class="checker"><div class="tile photo" style="--o:1"><img src="../images/16f6d3f77d1421b859a6f4f158fdae98.jpg" alt="Hanna with her morning coffee"></div><a class="tile fcard" style="--o:0" href="https://prymestate.com/clarity"><span class="hex butter">Free · questions + hypnosis</span><h3>What Do You Actually Want?</h3><p>The questions I ask my private clients. Your answers come back as a page about the woman you're becoming, plus a morning hypnosis so you get up already being her.</p><span class="dl">Find out, free <span aria-hidden="true">→</span></span></a><a class="tile fcard" style="--o:2" href="/vault"><span class="hex aqua">Free · 6 recordings</span><h3>The Hypnosis Vault</h3><p>My recordings, free. Morning tune-ups, the ones for the 2am noise, the ones for the days you can't make yourself start.</p><span class="dl">Open the vault <span aria-hidden="true">→</span></span></a><div class="tile photo" style="--o:3"><img src="../images/144d9ebc067d39218a6f0d743718ac96.jpg" alt="Sunset over the lake in Nelson"></div><div class="tile photo" style="--o:5"><img src="../images/eff0e1be5307a28e94b5d0b5fa36b7e4.jpg" alt="Hanna at her desk in her glasses"></div><a class="tile fcard" style="--o:4" href="/design"><span class="hex blush">Free quiz</span><h3>What's Your Brain Built For?</h3><p>Your design, explained for a woman with a business and a thousand ideas. Plus your weekly forecast, every Monday.</p><span class="dl">Take the quiz <span aria-hidden="true">→</span></span></a><a class="tile fcard" style="--o:6" href="/preview/yourday/"><span class="hex lilac">Free Claude skill</span><h3>Your Day, On One Card</h3><p>The card on my phone that tells me exactly what to do every morning. Absolutely life-changing for a popcorn brain. Claude builds yours.</p><span class="dl">Get the skill <span aria-hidden="true">→</span></span></a><div class="tile photo" style="--o:7"><img src="../images/3e9e4268fae966517f00dc6640ae1c20.jpg" alt="Hanna working on her laptop in the sun"></div><div class="tile photo" style="--o:9"><img src="../images/484c2f16e40d22c9ed1d466652681fd0.jpg" alt="Hanna with Gus and Winnie in the truck"></div><a class="tile fcard" style="--o:8" href="/fed"><span class="hex butter">Free Claude skill</span><h3>Claude Feeds You</h3><p>Claude learns your macros, your whole-food rules and what you won't touch, plans your week, then fills your cart for you.</p><span class="dl">Set it up <span aria-hidden="true">→</span></span></a><a class="tile fcard" style="--o:10" href="https://prymestate.com"><span class="hex aqua">Free · the app</span><h3>A Day in PRYMESTATE</h3><p>Walk around inside the app I run my whole human on: the training, the food, the recordings. One full day, free.</p><span class="dl">Try a day <span aria-hidden="true">→</span></span></a><div class="tile photo" style="--o:11"><img src="../images/b70d243814fd5266ccbc094d7399f567.jpg" alt="In the gym with headphones"></div></div>
+    <div class="checker"><div class="tile cut pink" style="--o:1"><img src="../images/cut/kauai.webp" alt="Hanna in Kauai in her sunglasses and cap"></div><a class="tile fcard" style="--o:0" href="https://prymestate.com/clarity"><span class="hex butter">Free · questions + hypnosis</span><h3>What Do You Actually Want?</h3><p>The questions I ask my private clients. Your answers come back as a page about the woman you're becoming, plus a morning hypnosis so you get up already being her.</p><span class="dl">Find out, free <span aria-hidden="true">→</span></span></a><a class="tile fcard" style="--o:2" href="/vault"><span class="hex aqua">Free · 6 recordings</span><h3>The Hypnosis Vault</h3><p>My recordings, free. Morning tune-ups, the ones for the 2am noise, the ones for the days you can't make yourself start.</p><span class="dl">Open the vault <span aria-hidden="true">→</span></span></a><div class="tile cut terra" style="--o:3"><img src="../images/cut/mountain-hike.webp" alt="Hanna on a mountain hike"></div><div class="tile cut butter" style="--o:5"><img src="../images/cut/bookshelf-smirk.webp" alt="Hanna by her bookshelf"></div><a class="tile fcard" style="--o:4" href="/design"><span class="hex blush">Free quiz</span><h3>What's Your Brain Built For?</h3><p>Your design, explained for a woman with a business and a thousand ideas. Plus your weekly forecast, every Monday.</p><span class="dl">Take the quiz <span aria-hidden="true">→</span></span></a><a class="tile fcard" style="--o:6" href="/preview/yourday/"><span class="hex lilac">Free Claude skill</span><h3>Your Day, On One Card</h3><p>The card on my phone that tells me exactly what to do every morning. Absolutely life-changing for a popcorn brain. Claude builds yours.</p><span class="dl">Get the skill <span aria-hidden="true">→</span></span></a><div class="tile cut aqua" style="--o:7"><img src="../images/cut/bookshelf-smile.webp" alt="Hanna smiling by her bookshelf"></div><div class="tile cut pink" style="--o:9"><img src="../images/cut/home-gym-pink-bench.webp" alt="Hanna in her home gym"></div><a class="tile fcard" style="--o:8" href="/fed"><span class="hex butter">Free Claude skill</span><h3>Claude Feeds You</h3><p>Claude learns your macros, your whole-food rules and what you won't touch, plans your week, then fills your cart for you.</p><span class="dl">Set it up <span aria-hidden="true">→</span></span></a><a class="tile fcard" style="--o:10" href="https://prymestate.com"><span class="hex aqua">Free · the app</span><h3>A Day in PRYMESTATE</h3><p>Walk around inside the app I run my whole human on: the training, the food, the recordings. One full day, free.</p><span class="dl">Try a day <span aria-hidden="true">→</span></span></a><div class="tile cut butter" style="--o:11"><img src="../images/cut/home-gym-sweaty.webp" alt="Hanna after a workout in her home gym"></div></div>
   </div>
 </section>
+
+
+<section class="proof">
+  <div class="grid">
+    <div class="ph"><img src="../images/hyrox-carry-wide.jpg" alt="Hanna carrying two kettlebells at a HYROX race"></div>
+    <div class="tx reveal">
+      <p class="eyebrow" style="color:var(--aqua)">The proof is the body. The change is the woman.</p>
+      <p class="big2">Still in <span>peri&shy;menopause.</span></p>
+      <p class="lead">Thirty pounds of fluff gone and still gone two years later. A clear head. More energy. None of it started in the gym. It started with who I decided I was.</p>
+      <a class="btn pop" style="align-self:flex-start" href="#library">See how I can help <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+<div class="racestrip" aria-hidden="true"><div class="mq-track"><img src="../images/hyrox-wallball.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-rope.jpg" alt="" style="--r:1.5deg"><img src="../images/hyrox-sandbag.jpg" alt="" style="--r:-1deg"><img src="../images/hyrox-boston-ski.jpg" alt="" style="--r:2deg"><img src="../images/hyrox-carry-tall.jpg" alt="" style="--r:-1.5deg"><img src="../images/hyrox-wallball-sq.jpg" alt="" style="--r:1deg"><img src="../images/hyrox-wallball.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-rope.jpg" alt="" style="--r:1.5deg"><img src="../images/hyrox-sandbag.jpg" alt="" style="--r:-1deg"><img src="../images/hyrox-boston-ski.jpg" alt="" style="--r:2deg"><img src="../images/hyrox-carry-tall.jpg" alt="" style="--r:-1.5deg"><img src="../images/hyrox-wallball-sq.jpg" alt="" style="--r:1deg"></div></div>
 
 <!-- CLAUDE SKILLS -->
 <section id="skills" class="kitchen">
@@ -394,7 +428,7 @@ section[style*="--blush"]{background:var(--aqua)!important}
 <!-- ABOUT -->
 <section id="about" class="about wrap">
   <div class="snaps">
-    <div class="polaroid" style="left:2%;top:0;width:54%;transform:rotate(-5deg)"><img src="../images/484c2f16e40d22c9ed1d466652681fd0.jpg" alt="Hanna with Gus and Winnie in the truck"></div>
+    <div class="polaroid" style="left:2%;top:0;width:54%;transform:rotate(-5deg)"><img src="../images/pink-dogs.jpg" alt="Hanna in a pink top with Gus and Winnie"></div>
     <div class="polaroid" style="right:2%;top:12%;width:48%;transform:rotate(4deg)"><img src="../images/16f6d3f77d1421b859a6f4f158fdae98.jpg" alt="Hanna with her morning coffee"></div>
     <div class="polaroid" style="left:22%;bottom:0;width:46%;transform:rotate(-1.5deg)"><img src="../images/144d9ebc067d39218a6f0d743718ac96.jpg" alt="Sunset over the lake in Nelson"></div>
   </div>
