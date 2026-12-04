@@ -291,6 +291,15 @@ section[style*="--blush"]{background:var(--aqua)!important}
 .folder.pc.reveal{opacity:1}
 @media (max-width:700px){.folder.pc h3{font-size:30px}.folder.pc p{font-size:14px}.pin-head h2.big{font-size:40px}.pin-head .eyebrow{font-size:10px;letter-spacing:2px}}
 @media (prefers-reduced-motion:reduce){.pin-lib{height:auto}.pin-stage{position:relative;height:auto;overflow:visible;padding-bottom:60px}.pin-cards{display:flex;flex-direction:column;gap:30px;align-items:center}.folder.pc{position:relative!important;left:auto;top:auto;transform:none}}
+
+.ba{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.ba figure{margin:0;position:relative;overflow:hidden}
+.ba img{width:100%;height:100%;object-fit:cover;object-position:center top;position:absolute;inset:0}
+.ba-b img{filter:saturate(.75)}
+.ba figcaption{position:absolute;left:14px;right:14px;bottom:16px;font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(24px,2.6vw,36px);line-height:.95;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.ba figcaption span{display:table;white-space:nowrap;font:700 11px 'Space Mono',monospace;letter-spacing:2px;text-transform:uppercase;padding:6px 10px;margin-bottom:8px;border-radius:999px;background:var(--cream);color:var(--ink);text-shadow:none}
+.ba-a figcaption span{background:var(--butter)}
+@media (max-width:700px){.ba{min-height:440px}.ba figcaption span{font-size:9px;letter-spacing:1px}}
 </style>
 </head>
 <body>
@@ -362,7 +371,10 @@ section[style*="--blush"]{background:var(--aqua)!important}
 
 <section class="proof">
   <div class="grid">
-    <div class="ph"><img src="../images/hyrox-carry-wide.jpg" alt="Hanna carrying two kettlebells at a HYROX race"></div>
+    <div class="ba">
+      <figure class="ba-b"><img src="../images/before-2023.jpg" alt="Hanna in February 2023"><figcaption><span>Before · Feb 2023</span>Puffy. Major brain fog.</figcaption></figure>
+      <figure class="ba-a"><img src="../images/hyrox-carry-wide.jpg" alt="Hanna carrying two kettlebells at a HYROX race"><figcaption><span>After</span>Still in perimenopause.</figcaption></figure>
+    </div>
     <div class="tx reveal">
       <p class="eyebrow" style="color:var(--aqua)">The proof is the body. The change is the woman.</p>
       <p class="big2">Still in <span>peri&shy;menopause.</span></p>
@@ -371,7 +383,7 @@ section[style*="--blush"]{background:var(--aqua)!important}
     </div>
   </div>
 </section>
-<div class="racestrip" aria-hidden="true"><div class="mq-track"><img src="../images/hyrox-wallball.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-rope.jpg" alt="" style="--r:1.5deg"><img src="../images/hyrox-sandbag.jpg" alt="" style="--r:-1deg"><img src="../images/hyrox-boston-ski.jpg" alt="" style="--r:2deg"><img src="../images/hyrox-carry-tall.jpg" alt="" style="--r:-1.5deg"><img src="../images/hyrox-wallball-sq.jpg" alt="" style="--r:1deg"><img src="../images/hyrox-wallball.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-rope.jpg" alt="" style="--r:1.5deg"><img src="../images/hyrox-sandbag.jpg" alt="" style="--r:-1deg"><img src="../images/hyrox-boston-ski.jpg" alt="" style="--r:2deg"><img src="../images/hyrox-carry-tall.jpg" alt="" style="--r:-1.5deg"><img src="../images/hyrox-wallball-sq.jpg" alt="" style="--r:1deg"></div></div>
+<div class="racestrip" aria-hidden="true"><div class="mq-track"><img src="../images/hyrox-wallball.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-rope.jpg" alt="" style="--r:1.5deg"><img src="../images/hyrox-sandbag.jpg" alt="" style="--r:-1deg"><img src="../images/hyrox-boston-ski.jpg" alt="" style="--r:2deg"><img src="../images/red-gym-mirror.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-carry-tall.jpg" alt="" style="--r:-1.5deg"><img src="../images/hyrox-wallball-sq.jpg" alt="" style="--r:1deg"><img src="../images/hyrox-wallball.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-rope.jpg" alt="" style="--r:1.5deg"><img src="../images/hyrox-sandbag.jpg" alt="" style="--r:-1deg"><img src="../images/hyrox-boston-ski.jpg" alt="" style="--r:2deg"><img src="../images/red-gym-mirror.jpg" alt="" style="--r:-2deg"><img src="../images/hyrox-carry-tall.jpg" alt="" style="--r:-1.5deg"><img src="../images/hyrox-wallball-sq.jpg" alt="" style="--r:1deg"></div></div>
 
 <!-- CLAUDE SKILLS -->
 <section id="skills" class="kitchen">
@@ -442,7 +454,7 @@ section[style*="--blush"]{background:var(--aqua)!important}
 <section id="about" class="about wrap">
   <div class="snaps">
     <div class="polaroid" style="left:2%;top:0;width:54%;transform:rotate(-5deg)"><img src="../images/pink-dogs.jpg" alt="Hanna in a pink top with Gus and Winnie"></div>
-    <div class="polaroid" style="right:2%;top:12%;width:48%;transform:rotate(4deg)"><img src="../images/16f6d3f77d1421b859a6f4f158fdae98.jpg" alt="Hanna with her morning coffee"></div>
+    <div class="polaroid" style="right:2%;top:12%;width:48%;transform:rotate(4deg)"><img src="../images/coffee-home.jpg" alt="Hanna with her morning coffee at home"></div>
     <div class="polaroid" style="left:22%;bottom:0;width:46%;transform:rotate(-1.5deg)"><img src="../images/144d9ebc067d39218a6f0d743718ac96.jpg" alt="Sunset over the lake in Nelson"></div>
   </div>
   <div style="display:flex;flex-direction:column;gap:22px">
