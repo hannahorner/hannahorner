@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://hannahorner.com/</loc></url>
-<url><loc>https://hannahorner.com/design/</loc></url>
-<url><loc>https://hannahorner.com/vault/</loc></url>
-<url><loc>https://hannahorner.com/yourday/</loc></url>
-<url><loc>https://hannahorner.com/fed/</loc></url>
-<url><loc>https://hannahorner.com/outofmyway/</loc></url>
-<url><loc>https://hannahorner.com/gogetit/</loc></url>
-<url><loc>https://hannahorner.com/notebook/</loc></url>
-<url><loc>https://hannahorner.com/notebook/your-week-by-design/</loc></url>
-<url><loc>https://hannahorner.com/notebook/road-to-vegas/</loc></url>
-<url><loc>https://hannahorner.com/notebook/the-brain/</loc></url>
-  <url><loc>https://hannahorner.com/made-with-claude/</loc></url>
+<url><loc>https://hannahorner.com/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/design/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/vault/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/yourday/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/fed/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/outofmyway/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/gogetit/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/clear/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/notebook/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/notebook/your-week-by-design/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/notebook/road-to-vegas/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/notebook/the-brain/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://hannahorner.com/made-with-claude/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>

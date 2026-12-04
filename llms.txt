@@ -1,0 +1,21 @@
+# Hanna Horner
+
+> Hanna Horner is a Swedish-born, Canada-based clinical hypnotherapist, NLP Master Practitioner and High Performance Coach. She has studied high performance since 1999 and coached 854 women. She works with women who have fast brains, a thousand ideas and a business to run, and her line is "Get out of your own way": change the story you tell yourself about yourself, and the life you live changes too. She is co-founder of the PRYMESTATE app and co-creator of the Money, Mind & Business Claude plugin.
+
+## Free
+- [What's your brain actually built for?](https://hannahorner.com/design/): free Human Design quiz from your real birth data; explains how you decide, how to run your day and why your plans don't stick.
+- [The Vault](https://hannahorner.com/vault/): six free hypnosis recordings for a whole day, from morning focus to sleep.
+- [YOUR DAY](https://hannahorner.com/yourday/): free Claude skill; Claude builds your whole day on one card every morning.
+- [Claude Feeds You](https://hannahorner.com/fed/): free Claude skill that learns your macros and food rules, plans your week and fills your grocery cart.
+- [CLEAR 2026](https://hannahorner.com/clear/): free live group hypnosis, Monday December 28, 2026, noon Mountain time.
+- [The Notebook](https://hannahorner.com/notebook/): weekly "Your week, by design" forecasts for each Human Design type, her own training, food and how she runs a business with a wild brain.
+
+## Paid
+- [OUT OF MY WAY](https://hannahorner.com/outofmyway/): 40 days of hypnosis with Hanna ($497 CAD): five new tracks, a daily card, a journal, live group sessions, the PRYMESTATE app for 40 days, a custom hypnosis recording and the Money, Mind & Business Claude plugin.
+- [GO GET IT](https://hannahorner.com/gogetit/): 12 weeks one on one with Hanna, with hypnosis recordings made for one person; no calls to schedule.
+- [Money, Mind & Business](https://moneymindandbusiness.com/your-team): the Claude plugin she runs her business on (content, emails, sales replies, site, day card).
+- [PRYMESTATE](https://prymestate.com): the training, food and hypnosis app she runs her own health on ($37/month).
+
+## About this site
+- [How this site was made](https://hannahorner.com/made-with-claude/): every part of this site and the Claude skill that built it.
+- Hypnosis is not medical or psychological treatment. Supplements on this site are what Hanna personally takes, not recommendations.

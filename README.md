@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## SEO and AI search
+After adding or rewriting a page, add it to PAGES in tools/seo.py and run `python3 tools/seo.py`. It writes the canonical, share tags and structured data into each page, and rebuilds sitemap.xml. Keep llms.txt current by hand.
