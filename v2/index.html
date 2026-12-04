@@ -162,7 +162,7 @@ footer .links{display:flex;flex-direction:column;gap:10px;font-size:15px}
 </head>
 <body>
 
-<div class="banner">NEW · OUT OF MY WAY starts January 1 · 40 days to get out of your own way · <a href="/preview/outofmyway/">See what's inside</a></div>
+<div class="banner">NEW · <span data-ever="OUT OF MY WAY">OUT OF MY WAY starts January 1</span> · 40 days to get out of your own way · <a href="/preview/outofmyway/">See what's inside</a></div>
 
 <header class="nav">
   <a class="logo" href="#top">Hanna Horner</a>
@@ -297,10 +297,10 @@ footer .links{display:flex;flex-direction:column;gap:10px;font-size:15px}
         <p class="price">$197 CAD · delivered in 3–5 business days</p>
         <a class="more" href="https://prymestate.com/custom-hypnosis">See how it works →</a>
       </div></div>
-      <div class="folder f2" style="--i:1"><div class="tab">Starts January 1</div><div class="body">
+      <div class="folder f2" style="--i:1"><div class="tab"><span data-ever="Day 1 is the day you say yes">Starts January 1</span></div><div class="body">
         <div class="row"><span class="n">02</span><span class="kicker">Get out of<br>your own way</span></div>
         <h3>OUT OF MY WAY</h3>
-        <p>40 days from January 1. New recordings (CLEAR, THE CIRCLE, MORNING and NIGHT), a daily card in your journal and your inbox, 2 lives with me, the PRYMESTATE app for all 40 days, and a custom hypnosis recording made just for you. The year you don't let slip through your fingers.</p>
+        <p><span data-ever="40 days, and Day 1 is the day you say yes.">40 days from January 1.</span> New recordings (CLEAR, THE CIRCLE, MORNING and NIGHT), a daily card in your journal and your inbox, <span data-ever="a live session with me every month,">2 lives with me,</span> the PRYMESTATE app for all 40 days, and a custom hypnosis recording made just for you. The year you don't let slip through your fingers.</p>
         <p class="price">$497 CAD · custom hypnosis recording included</p>
         <a class="more" href="/preview/outofmyway/">See OUT OF MY WAY →</a>
       </div></div>
@@ -424,5 +424,5 @@ footer .links{display:flex;flex-direction:column;gap:10px;font-size:15px}
 <div class="preview-note">v2 preview · not live yet</div>
 
 
-</body>
+<script>/* Launch copy until Sun Jan 4 2027 23:59 Mountain, evergreen after (Hanna, 4 Dec 2026) */if(Date.now()>=Date.UTC(2027,0,5,6,59,0)){document.querySelectorAll("[data-ever]").forEach(function(e){e.textContent=e.getAttribute("data-ever")});document.querySelectorAll("[data-launch]").forEach(function(e){e.remove()})}</script></body>
 </html>
