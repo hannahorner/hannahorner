@@ -17,7 +17,7 @@ PERSON = {
 PAGES = {
   "": ("home", {}),
   "design/": ("free", {"name": "What's your brain actually built for? Free Human Design quiz"}),
-  "vault/": ("free", {"name": "The Vault: six free hypnosis recordings", "desc": "Six free hypnosis recordings from clinical hypnotherapist Hanna Horner: morning focus, confidence, a noon reset (NSDR), the dream you stopped saying out loud, evening focus and deep sleep."}),
+  "vault/": ("free", {"name": "The Vault: six free hypnosis recordings", "desc": "Six free hypnosis recordings from clinical hypnotherapist Hanna Horner: wake up tuned into your goals, quiet the second guessing, reset at noon, want the big thing again, close the day and sleep."}),
   "yourday/": ("free", {"name": "YOUR DAY: a free Claude skill that builds your day on one card", "desc": "A free Claude skill from Hanna Horner: every morning your Claude builds one page with your North Star, three wins and your whole day in order. For popcorn brains with a business."}),
   "fed/": ("free", {"name": "Claude Feeds You: a free Claude skill for meal plans and shopping"}),
   "outofmyway/": ("product", {"name": "OUT OF MY WAY", "price": "497", "currency": "CAD"}),
