@@ -28,6 +28,7 @@ PAGES = {
   "notebook/road-to-vegas/": ("post", {"date": "2026-12-04"}),
   "notebook/the-brain/": ("post", {"date": "2026-12-03"}),
   "made-with-claude/": ("about", {}),
+  "shelves/": ("about", {}),
 }
 
 def esc(s): return html.escape(s, quote=True)
