@@ -28,7 +28,7 @@ PAGES = {
   "notebook/road-to-vegas/": ("post", {"date": "2026-12-04"}),
   "notebook/the-brain/": ("post", {"date": "2026-12-03"}),
   "made-with-claude/": ("about", {}),
-  "shelves/": ("about", {}),
+  "shelves/": ("about", {"desc": "What clinical hypnotherapist Hanna Horner personally keeps on her shelves: daily basics, immune herbs and mushrooms, homeopathic first aid, training, sleep and gut. Not a recommendation, not medical advice."}),
 }
 
 def esc(s): return html.escape(s, quote=True)
