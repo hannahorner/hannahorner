@@ -186,7 +186,7 @@ SEQUENCES = [
         "- In Claude, go to Customize, then Skills. Tap +, choose Upload a skill and pick the file.",
         "- Start a new chat and type \"Build my day\".",
         "Check the minimum first: a paid Claude plan (Pro is enough), file creation switched on (Settings, then Capabilities) and one calendar connected.",
-        "Then block about an hour, once. That's the interview, and it IS the magic. The more of HER your Claude knows, the more exact every morning gets. Voice notes are fine.",
+        "Then block about an hour, once. That's the interview, and it IS the magic. The more of HER your Claude knows, the more exact every morning gets. Even better: talk it. Tap the sound wave next to the microphone and Claude asks you every question out loud.",
         "Hanna",
         f"PS:The NSDR recording is yours too, for the afternoons your brain is fried: <a href=\"{YD_NSDR}\">play it here</a>",
       ]},
