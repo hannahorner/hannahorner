@@ -4,10 +4,10 @@ It rewrites the block between <!--seo--> and <!--/seo--> in each page's <head>, 
 import json, re, html, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://hannahorner.com"
-OG = SITE + "/images/og-default.jpg"
+OG = SITE + "/images/og-home.jpg"
 PERSON = {
   "@type": "Person", "@id": SITE + "/#hanna", "name": "Hanna Horner", "url": SITE + "/",
-  "image": SITE + "/images/og-default.jpg",
+  "image": SITE + "/images/og-home.jpg",
   "jobTitle": "Clinical Hypnotherapist, NLP Master Practitioner and High Performance Coach",
   "description": "Swedish-born, Canada-based clinical hypnotherapist and high performance coach for women with fast brains and a business to run. Co-creator of the Money, Mind & Business Claude plugin and co-founder of the PRYMESTATE app.",
   "knowsAbout": ["Hypnotherapy", "NLP", "Human Design", "Sustainable high performance", "Perimenopause", "HYROX", "Claude AI for small business"],
@@ -15,7 +15,7 @@ PERSON = {
 }
 # path: (type, extra)
 PAGES = {
-  "": ("home", {}),
+  "": ("home", {"desc": "Clinical hypnotherapist Hanna Horner. Get out of your own way: free hypnosis, a brain quiz, and the AI team she runs her business on."}),
   "design/": ("free", {"name": "What's your brain actually built for? Free Human Design quiz"}),
   "vault/": ("free", {"name": "The Vault: six free hypnosis recordings", "desc": "Six free hypnosis recordings from clinical hypnotherapist Hanna Horner: wake up tuned into your goals, quiet the second guessing, reset at noon, want the big thing again, close the day and sleep."}),
   "yourday/": ("free", {"name": "YOUR DAY: a free Claude skill that builds your day on one card", "desc": "A free Claude skill from Hanna Horner: every morning your Claude builds one page with your North Star, three wins and your whole day in order. For popcorn brains with a business."}),
@@ -25,10 +25,10 @@ PAGES = {
   "clear/": ("event", {"name": "CLEAR 2026: free live group hypnosis", "start": "2026-12-28T12:00:00-07:00", "end": "2026-12-28T13:00:00-07:00"}),
   "notebook/": ("blog", {}),
   "notebook/your-week-by-design/": ("post", {"date": "2026-12-04", "image": SITE + "/notebook/your-week-by-design/img/og.jpg"}),
-  "notebook/built-between-dog-walks/": ("post", {"date": "2026-12-04", "desc": "Happy dogs at 5 am, a walk without my phone, a Danish deli and a new vacuum. Meanwhile my Claude built my whole website. Here is the day."}),
+  "notebook/built-between-dog-walks/": ("post", {"date": "2026-12-04", "image": SITE + "/images/og-made.jpg", "desc": "Happy dogs at 5 am, a walk without my phone, a Danish deli and a new vacuum. Meanwhile my Claude built my whole website. Here is the day."}),
   "notebook/road-to-vegas/": ("post", {"date": "2026-12-04"}),
   "notebook/the-brain/": ("post", {"date": "2026-12-03"}),
-  "made-with-claude/": ("about", {}),
+  "made-with-claude/": ("about", {"image": SITE + "/images/og-made.jpg"}),
   "shelves/": ("about", {"desc": "What clinical hypnotherapist Hanna Horner personally keeps on her shelves: daily basics, immune herbs and mushrooms, homeopathic first aid, training, sleep and gut. Not a recommendation, not medical advice."}),
 }
 
@@ -81,6 +81,9 @@ def build(path, kind, x, src):
       f'<meta property="og:description" content="{esc(desc)}">',
       f'<meta property="og:url" content="{url}">',
       f'<meta property="og:image" content="{img}">',
+      '<meta property="og:image:width" content="1200">',
+      '<meta property="og:image:height" content="630">',
+      f'<meta property="og:image:alt" content="{title.split(" · ")[0]}">',
       '<meta name="twitter:card" content="summary_large_image">',
       f'<meta name="twitter:title" content="{esc(title)}">',
       f'<meta name="twitter:description" content="{esc(desc)}">',
