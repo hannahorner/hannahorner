@@ -4,7 +4,7 @@
 
 ## Free
 - [What's your brain actually built for?](https://hannahorner.com/design/): free Human Design quiz from your real birth data; explains how you decide, how to run your day and why your plans don't stick.
-- [The Vault](https://hannahorner.com/vault/): nine free hypnosis recordings for a whole day: wake up tuned into your goals, quiet the second guessing, keep going when the day goes sideways, reset at noon, finish strong, sleep.
+- [The Vault](https://hannahorner.com/vault/): ten free hypnosis recordings for a whole day: wake up tuned into your goals, quiet the second guessing, keep going when the day goes sideways, reset at noon, finish strong, sleep.
 - [YOUR DAY](https://hannahorner.com/yourday/): free Claude skill; Claude builds your whole day on one card every morning.
 - [Claude Feeds You](https://hannahorner.com/fed/): free Claude skill that learns your macros and food rules, plans your week and fills your grocery cart.
 - [CLEAR 2026](https://hannahorner.com/clear/): free live group hypnosis, Monday December 28, 2026, noon Mountain time.
