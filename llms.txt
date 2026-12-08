@@ -14,7 +14,7 @@
 - [OUT OF MY WAY](https://hannahorner.com/outofmyway/): 40 days of hypnosis with Hanna ($497 CAD): five new tracks, a daily card, a journal, live group sessions, the PRYMESTATE app for 40 days, a custom hypnosis recording and the Money, Mind & Business Claude plugin.
 - [GO GET IT](https://hannahorner.com/gogetit/): 12 weeks one on one with Hanna, with hypnosis recordings made for one person; no calls to schedule.
 - [Money, Mind & Business](https://moneymindandbusiness.com/your-team): the Claude plugin she runs her business on (content, emails, sales replies, site, day card).
-- [PRYMESTATE](https://prymestate.com): the training, food and hypnosis app she runs her own health on ($37/month).
+- [PRYMESTATE](https://hannahorner.com/prymestate/): the hypnosis, training and food app built on the system she runs her own health on ($37 CAD/month). The app itself lives at https://prymestate.com.
 
 ## About this site
 - [How this site was made](https://hannahorner.com/made-with-claude/): every part of this site and the Claude skill that built it.

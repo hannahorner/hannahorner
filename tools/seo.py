@@ -21,6 +21,7 @@ PAGES = {
   "yourday/": ("free", {"name": "YOUR DAY: a free Claude skill that builds your day on one card", "desc": "A free Claude skill from Hanna Horner: every morning your Claude builds one page with your North Star, three wins and your whole day in order. For popcorn brains with a business."}),
   "fed/": ("free", {"name": "Claude Feeds You: a free Claude skill for meal plans and shopping"}),
   "outofmyway/": ("product", {"name": "OUT OF MY WAY", "price": "497", "currency": "CAD"}),
+  "prymestate/": ("product", {"name": "PRYMESTATE: the app that starts with the inner noise", "price": "37", "currency": "CAD"}),
   "gogetit/": ("service", {"name": "GO GET IT: 12 weeks one on one with Hanna Horner", "price": "3000", "currency": "CAD"}),
   "clear/": ("event", {"name": "CLEAR 2026: free live group hypnosis", "start": "2026-12-28T12:00:00-07:00", "end": "2026-12-28T13:00:00-07:00"}),
   "notebook/": ("blog", {}),
