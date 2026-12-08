@@ -17,11 +17,11 @@ PERSON = {
 PAGES = {
   "": ("home", {"desc": "Clinical hypnotherapist Hanna Horner. Get out of your own way: free hypnosis, a brain quiz, and the AI team she runs her business on."}),
   "design/": ("free", {"name": "What's your brain actually built for? Free Human Design quiz"}),
-  "vault/": ("free", {"name": "The Vault: six free hypnosis recordings", "desc": "Six free hypnosis recordings from clinical hypnotherapist Hanna Horner: wake up tuned into your goals, quiet the second guessing, reset at noon, want the big thing again, close the day and sleep."}),
+  "vault/": ("free", {"name": "The Vault: ten free hypnosis recordings", "desc": "Ten free hypnosis recordings from clinical hypnotherapist Hanna Horner: wake up tuned into your goals, quiet the second guessing, keep going when the day goes sideways, put yourself first, reset at noon, want the big thing again, finish strong, hit send on the business stuff, close the day and sleep."}),
   "yourday/": ("free", {"name": "YOUR DAY: a free Claude skill that builds your day on one card", "desc": "A free Claude skill from Hanna Horner: every morning your Claude builds one page with your North Star, three wins and your whole day in order. For popcorn brains with a business."}),
   "fed/": ("free", {"name": "Claude Feeds You: a free Claude skill for meal plans and shopping"}),
   "outofmyway/": ("product", {"name": "OUT OF MY WAY", "price": "497", "currency": "CAD"}),
-  "prymestate/": ("product", {"name": "PRYMESTATE: the app that starts with the inner noise", "price": "37", "currency": "CAD"}),
+  "prymestate/": ("product", {"name": "PRYMESTATE app: hypnosis first, then training and macros", "desc": "PRYMESTATE is a training, food and hypnosis app for women who know what to do and are done not doing it. Daily hypnosis recordings from clinical hypnotherapist Hanna Horner, then strength, cardio, macros and an AI coach. $37 CAD a month.", "price": "37", "currency": "CAD"}),
   "gogetit/": ("service", {"name": "GO GET IT: 12 weeks one on one with Hanna Horner", "price": "3000", "currency": "CAD"}),
   "clear/": ("event", {"name": "CLEAR 2026: free live group hypnosis", "start": "2026-12-28T12:00:00-07:00", "end": "2026-12-28T13:00:00-07:00"}),
   "notebook/": ("blog", {}),
