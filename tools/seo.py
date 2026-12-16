@@ -17,6 +17,7 @@ PERSON = {
 PAGES = {
   "": ("home", {"desc": "Clinical hypnotherapist Hanna Horner. Get out of your own way: free hypnosis, a brain quiz, and the AI team she runs her business on."}),
   "design/": ("free", {"name": "What's your brain actually built for? Free Human Design quiz"}),
+  "clarity/": ("free", {"name": "What do you actually want? Free questions and the Light The Line morning hypnosis"}),
   "vault/": ("free", {"name": "The Vault: ten free hypnosis recordings", "desc": "Ten free hypnosis recordings from clinical hypnotherapist Hanna Horner: wake up tuned into your goals, quiet the second guessing, keep going when the day goes sideways, put yourself first, reset at noon, want the big thing again, finish strong, hit send on the business stuff, close the day and sleep."}),
   "yourday/": ("free", {"name": "YOUR DAY: a free Claude skill that builds your day on one card", "desc": "A free Claude skill from Hanna Horner: every morning your Claude builds one page with your North Star, three wins and your whole day in order. For popcorn brains with a business."}),
   "fed/": ("free", {"name": "Claude Feeds You: a free Claude skill for meal plans and shopping"}),
