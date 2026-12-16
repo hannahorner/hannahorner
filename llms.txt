@@ -5,6 +5,8 @@
 ## Free
 - [What's your brain actually built for?](https://hannahorner.com/design/): free Human Design quiz from your real birth data; explains how you decide, how to run your day and why your plans don't stick.
 - [What do you actually want?](https://hannahorner.com/clarity/): free questions about what you actually want, then Light The Line, a 19-minute morning hypnosis recording.
+- [Custom hypnosis](https://hannahorner.com/custom-hypnosis/): one hypnosis recording written and recorded from your own words, $197 CAD.
+- [The Belief Playbook](https://hannahorner.com/notebook/belief-playbook-what-you-believe-shows-up/) and [The Hypnosis Playbook](https://hannahorner.com/notebook/hypnosis-playbook-know-what-to-do-but-dont/): free research playbooks.
 - [The Vault](https://hannahorner.com/vault/): ten free hypnosis recordings for a whole day: wake up tuned into your goals, quiet the second guessing, keep going when the day goes sideways, reset at noon, finish strong, sleep.
 - [YOUR DAY](https://hannahorner.com/yourday/): free Claude skill; Claude builds your whole day on one card every morning.
 - [Claude Feeds You](https://hannahorner.com/fed/): free Claude skill that learns your macros and food rules, plans your week and fills your grocery cart.
