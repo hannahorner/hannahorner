@@ -2,7 +2,7 @@ import sys, re, html as H
 sys.path.insert(0,'.')
 from render import page, P
 from emails import NAME, WEEK, QUIZ, OOMW
-DATE=sys.argv[1] if len(sys.argv)>1 else '2026-12-21'
+DATE=sys.argv[1] if len(sys.argv)>1 else '2026-12-28'
 SITE=sys.argv[2] if len(sys.argv)>2 else '/home/claude/hannahorner'
 CLEAR='https://hannahorner.com/clear/'
 src=open(SITE+'/notebook/your-week-by-design/index.html').read()
@@ -17,11 +17,11 @@ for i,(name,body) in enumerate(blocks):
 allsec="".join(f'<p style="{P}font-size:22px;"><strong>{n}</strong></p>{sec(b)}' for n,b in blocks)
 cond.append(f'{{% else %}}<p style="{P}">Don\'t know your type yet? <a href="{QUIZ}">Take the quiz</a> (about three minutes) and next Monday your section goes on top. Here\'s everyone this week:</p>{allsec}{{% endif %}}')
 body=[f"Hey {NAME},",
- "Christmas week. Three and a half working days, a full moon, the longest night of the year, and an inbox full of \"just quickly before the holidays\". Short, loud and nobody's idea of a normal week.",
- "Here's how to run it your way, by your design:",
+ "It's that weird week where nobody knows what day it is, breakfast is leftover chocolate, and the whole internet wants your 2027 goals by midnight on Thursday.",
+ "You don't have to plan your year the way everybody else does. Some of us need sticky notes, some of us need a nap first. Here's how to do it your way, by your design:",
  "RAW:"+"".join(cond),
  f"BTN:Read all five types|{WEEK}",
  "Hanna",
- f"PS:CLEAR 2026, my free live group hypnosis, is next Monday, December 28 at noon Mountain. <a href=\"{CLEAR}\">Save your spot</a>."]
-open(f'monday_{DATE}.html','w').write(page({"subject":"Your week, by design 🔮","body":body},"The short, loud Christmas week. Here's yours."))
+ f"PS:CLEAR 2026, my free live group hypnosis, is TODAY. You lie down, you close your eyes, and we clear out the old year before you write one single goal for 2027. <a href=\"{CLEAR}\">Save your spot</a> (the time's on the page)."]
+open(f'monday_{DATE}.html','w').write(page({"subject":"Your week, by design 🔮","body":body},"Before you write one single 2027 goal, read yours."))
 print(len(blocks),[b[0] for b in blocks])
