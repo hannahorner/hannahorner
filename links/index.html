@@ -17,13 +17,13 @@
 body{margin:0;background:var(--cream);color:var(--plum);font-family:Montserrat,"Helvetica Neue",Arial,sans-serif}
 a{color:inherit}
 a:focus-visible{outline:3px solid var(--aqua-deep);outline-offset:3px}
-.wrap{max-width:560px;margin:0 auto;padding:28px 18px 56px}
-header{text-align:center}
-.av{width:116px;height:116px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #fff,0 10px 28px rgba(58,42,44,.18)}
-h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px;line-height:1.05;margin:16px 0 8px}
-.tag{font-size:17px;line-height:1.55;margin:0 auto;max-width:28em}
+.wrap{max-width:560px;margin:0 auto;padding:18px 18px 56px}
+header{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.av{width:84px;height:84px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #fff,0 10px 28px rgba(58,42,44,.18)}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1.05;margin:0 0 4px}
+.tag{font-size:15px;line-height:1.45;margin:0}
 .tag b{color:var(--rose)}
-.tri{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+.tri{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:26px 0 0;padding:0;list-style:none}
 .tri a{display:inline-block;padding:9px 16px;border-radius:999px;background:#fff;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px var(--plum)}
 section{margin-top:34px}
 .lbl{font-family:'Bebas Neue',Impact,sans-serif;font-size:38px;line-height:1;letter-spacing:.5px;margin:0}
@@ -35,11 +35,13 @@ section{margin-top:34px}
 .card h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:27px;line-height:1.1;margin:10px 0 6px}
 .card p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
 .go{display:block;margin-top:10px;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--rose)}
-.hero{--c:var(--rose);background:var(--plum);color:var(--cream)}
-.hero h3{font-size:32px;color:var(--cream)}
-.hero p{color:#E6DAD4}
-.hero .go{color:var(--butter)}
-.hero .pill{background:var(--butter)}
+.wheel{display:block;text-decoration:none;color:var(--plum);background:#fffdf9;border-radius:26px;overflow:hidden;margin-top:16px;box-shadow:0 14px 34px rgba(58,42,44,.16)}
+.wheel img{display:block;width:100%;height:auto}
+.wheel div{padding:20px 22px 24px;text-align:center}
+.wheel h2{text-wrap:balance;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1.02;margin:12px 0 10px}
+.wheel h2 i{color:#7A4F12}
+.wheel p{margin:16px auto 0;font-size:16px;line-height:1.55;color:var(--muted);max-width:26em}
+.btn{display:block;padding:18px 20px;border-radius:999px;background:var(--plum);color:#fff;font-size:18px;font-weight:700}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 .chips a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#fff;text-decoration:none;font-family:'Bebas Neue',Impact,sans-serif;font-size:22px;letter-spacing:1px;box-shadow:inset 0 0 0 1.5px var(--gold)}
 .brain{--c:var(--aqua);--cb:var(--aqua-soft)}
@@ -53,26 +55,33 @@ footer a{margin:0 8px}
 <body>
 <div class="wrap">
 <header>
-  <img class="av" src="/images/links-avatar.jpg" alt="Hanna Horner smiling in front of her bookshelf" width="116" height="116">
-  <h1>Hanna Horner</h1>
-  <p class="tag">I fix the body, the brain <b>AND</b> the business. Greedy, I know 💅<br>Get out of your own way. Everything here is free.</p>
-  <ul class="tri" aria-label="Jump to">
+  <img class="av" src="/images/links-avatar.jpg" alt="Hanna Horner smiling in front of her bookshelf" width="84" height="84">
+  <div><h1>Hanna Horner</h1>
+  <p class="tag">I fix the body, the brain <b>AND</b> the business. Greedy, I know 💅</p></div>
+</header>
+
+<a class="wheel" href="https://moneymindandbusiness.com/life-wheel?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=wheel_reel&amp;utm_content=links">
+  <img src="/images/links-wheel.jpg" alt="A lopsided gold wheel with eight slices: business 9, love 7, money 6, growth 6, friends 5, health 4, giving back 3, fun 2" width="1040" height="770">
+  <div>
+    <span class="pill" style="background:var(--butter)">From my Reel · free · 7 min</span>
+    <h2>If your life was a wheel, <i>would it roll?</i></h2>
+    <span class="btn">Score my wheel →</span>
+    <p>Score eight slices of your life and say what a 10 looks like in your own words. You get your own page back, with your three things to start with and tomorrow morning already planned.</p>
+  </div>
+</a>
+
+<nav aria-label="Jump to">
+  <ul class="tri">
     <li><a href="#brain">Brain</a></li>
     <li><a href="#business">Business</a></li>
     <li><a href="#body">Body</a></li>
   </ul>
-</header>
-
-<a class="card hero" href="https://prymestate.com/clarity?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links">
-  <span class="pill">Start here · free · 10 min</span>
-  <h3>What Do You Actually Want?</h3>
-  <p>The questions I ask my private clients. Your answers come back as a page about the woman you're becoming, plus a morning hypnosis so you get up already being her.</p>
-  <span class="go">Start the questions →</span>
-</a>
+</nav>
 
 <section id="brain" class="brain">
   <h2 class="lbl">Brain <span>· hypnosis</span></h2>
   <p class="sub">For the noise in your head.</p>
+  <a class="card" href="https://prymestate.com/clarity?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free · 10 min</span><h3>What Do You Actually Want?</h3><p>The questions I ask my private clients. Your answers come back as a page about the woman you want to be, plus a morning hypnosis to go with it.</p><span class="go">Start the questions →</span></a>
   <a class="card" href="/vault/"><span class="pill">Free · 10 recordings</span><h3>The Hypnosis Vault</h3><p>Morning tune-ups, the ones for the 2am noise, and the ones for the days you can't make yourself start. Each one tells you when to play it.</p><span class="go">Open the Vault →</span></a>
   <a class="card" href="/design/"><span class="pill">Free quiz · 3 min</span><h3>What's your brain built for?</h3><p>Not a horoscope. How you're wired to decide, work and recharge, from your real birth data. Comes with a hypnosis track made for your type.</p><span class="go">Take the quiz →</span></a>
 </section>
@@ -80,8 +89,7 @@ footer a{margin:0 8px}
 <section id="business" class="biz">
   <h2 class="lbl">Business <span>· Claude</span></h2>
   <p class="sub">Hand Claude the boring part.</p>
-  <a class="card" href="https://moneymindandbusiness.com/new-year?utm_source=hannahorner"><span class="pill">My Claude plugin</span><h3>Your Day, on one card</h3><p>The card on my phone that tells me exactly what to do every morning. Absolutely life-changing for a fast brain. It comes with my Claude plugin.</p><span class="go">See the plugin →</span></a>
-  <a class="card" href="https://moneymindandbusiness.com/your-team?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free to look · 25 skills</span><h3>Meet the AI team I run my business on</h3><p>Every single thing you can ask it for, from your website to your Reels to your DMs. Steal the ideas.</p><span class="go">Meet the team →</span></a>
+  <a class="card" href="https://moneymindandbusiness.com/your-team?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free to look</span><h3>Meet the AI team I run my business on</h3><p>Every single thing you can ask it for, from your website to your Reels to your DMs. Steal the ideas.</p><span class="go">Meet the team →</span></a>
 </section>
 
 <section id="body" class="body">
@@ -89,7 +97,7 @@ footer a{margin:0 8px}
   <p class="sub">Training, food and recovery, with zero guessing.</p>
   <a class="card" href="https://prymestate.com/try?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free · one full day</span><h3>A Day in PRYMESTATE</h3><p>Walk around inside the app I run my whole human on: the training, the food, the recordings.</p><span class="go">Try a day →</span></a>
   <a class="card" href="/fed/"><span class="pill">Free Claude skill</span><h3>Claude Feeds You</h3><p>Your whole week of clean, protein-first meals planned and in your cart. Never salads. PROTEIN.</p><span class="go">Get fed →</span></a>
-  <a class="card" href="https://prymestate.com/body?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free · 5 min · mostly tapping</span><h3>The fluff. The fog. The tired.</h3><p>You know exactly what to do. So why aren't you doing it?? Meet the woman who actually does it, plus a short hypnosis.</p><span class="go">Start the body questions →</span></a>
+  <a class="card" href="https://prymestate.com/body?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free · 5 min · mostly tapping</span><h3>The fluff. The fog. The tired.</h3><p>You know exactly what to do. So why aren't you doing it?? Five minutes of honest questions, plus a short hypnosis.</p><span class="go">Start the body questions →</span></a>
   <a class="card" href="https://prymestate.com/food-audit?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free · 2 min · with Selina</span><h3>Plate check</h3><p>Tell my co-founder Selina what you ate yesterday and see your protein, carbs and fats next to a starting point for your goal.</p><span class="go">Check my plate →</span></a>
   <a class="card" href="https://prymestate.com/quiz?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Free quiz + guide</span><h3>Why isn't it showing?</h3><p>Doing everything right and it's STILL not showing?? Take the quiz and get my perimenopause guide.</p><span class="go">Take the quiz →</span></a>
   <div class="card"><span class="pill">Free · PDF playbooks</span><h3>The playbooks</h3><p>Pick the one you need. Research, your page to fill in, and a week to tick off.</p>
@@ -112,15 +120,15 @@ footer a{margin:0 8px}
 <section class="paid">
   <h2 class="lbl">Ready for <span>more?</span></h2>
   <p class="sub">When free isn't enough anymore.</p>
-  <a class="card" href="https://prymestate.com/custom-hypnosis?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Recording · made for you</span><h3>Hear her every day</h3><p>One hypnosis recording built from your own words, in my voice.</p><span class="go">Get your recording →</span></a>
+  <a class="card" href="https://prymestate.com/custom-hypnosis?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Recording · made for you</span><h3>Your own hypnosis recording</h3><p>Written from your own words and recorded in my voice, just for you.</p><span class="go">Get your recording →</span></a>
   <a class="card" href="/outofmyway/"><span class="pill">Starts Jan 1</span><h3>OUT OF MY WAY</h3><p>New tracks and a daily card for 40 days, so this year you stop getting in your own way.</p><span class="go">See it →</span></a>
-  <a class="card" href="https://moneymindandbusiness.com/mmb2?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Claude plugin · 25 skills</span><h3>Money, Mind &amp; Business</h3><p>The whole AI team I run my business on, inside your own Claude.</p><span class="go">Get the team →</span></a>
+  <a class="card" href="https://moneymindandbusiness.com/new-year?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">My Claude plugin</span><h3>Money, Mind &amp; Business</h3><p>The AI team I run my business on, inside your own Claude. It comes with the card on my phone that tells me what to do every morning. Absolutely life-changing for a fast brain.</p><span class="go">Get the team →</span></a>
   <a class="card" href="https://prymestate.com/?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">The app</span><h3>PRYMESTATE</h3><p>Training, fuel and mind in one place. The app I live in.</p><span class="go">See the app →</span></a>
 </section>
 
 <section class="biz" lang="sv">
   <h2 class="lbl">På <span>svenska</span></h2>
-  <a class="card" href="https://moneymindandbusiness.com/rampa-upp?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">RAMP UP inför 2027</span><h3>Ditt AI-system</h3><p>Claude-skills som bygger din dag åt dig, plus live med mig och Camilla Gyllensvan.</p><span class="go">Läs mer →</span></a>
+  <a class="card" href="https://moneymindandbusiness.com/nya-aret?utm_source=instagram&amp;utm_medium=bio&amp;utm_content=links"><span class="pill">Min Claude-plugin · svenska</span><h3>Din dag, på ett kort</h3><p>Kortet i min telefon som säger exakt vad jag ska göra varje morgon. Du får det med pluginen som jag och Camilla Gyllensvan har gjort.</p><span class="go">Läs mer →</span></a>
 </section>
 
 <footer>
