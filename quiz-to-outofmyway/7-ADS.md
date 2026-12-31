@@ -19,13 +19,13 @@ They are written, not put into Ads Manager: this chat can't reach it. Nothing ca
 **Say this:**
 People find out their Human Design, they nod at every single line, and then they go.... okay, now what?? And mostly what they get is another chart.
 I'm a clinical hypnotherapist. I use Human Design to understand my clients, so for me the chart is where it STARTS.
-So I made a free quiz. It's five taps, then a birth date, a time and a place. It shows how you're built to decide and why plans don't stick. And then at the bottom it gets to the now what.
+So I made a free quiz. It's six taps, then a birth date, a time and a place. It shows how you're built to decide and why plans don't stick. And then at the bottom it gets to the now what.
 It takes about three minutes. The link's right here.
 
 **Text above the ad:**
 People find out their Human Design and then go.... now what??
 I'm a clinical hypnotherapist and I use it to understand my clients. It isn't science and I won't say it is. But it's a really good place to start.
-Free quiz, about three minutes. Five taps, a birth date, a time and a place.
+Free quiz, about three minutes. Six taps, a birth date, a time and a place.
 
 ## Ad 2. "I sold planners"
 **On screen, first second:** I SOLD planners. I couldn't follow my own plans.

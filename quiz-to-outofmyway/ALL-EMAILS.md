@@ -1,13 +1,13 @@
 # The four emails after the quiz
 
-Drafts, ready to paste into Brevo. Nothing is switched on. They go to people who took the quiz on hannahorner.com/design, and they sell one thing: OUT OF MY WAY, $497 CAD.
+Drafts, ready to paste into Brevo. Nothing is switched on. They go to people who took the quiz on hannahorner.com/design, and they follow what she answered in the quiz: OUT OF MY WAY ($497 CAD) for most, GO GET IT ($3,000 CAD) for the ones who say they want it one on one.
 
 | Email | Goes out | Subject | Replaces today's |
 |---|---|---|---|
 | 0 | Right away | Your brain, explained (keep this one) | Quiz 0, same email, small fixes |
 | 1 | Day 1 (the day after the quiz) | you found out your Human Design. now what?? | Quiz 1 |
 | 2 | Day 3 | I sold planners | Quiz 2 |
-| 3 | Day 5 | picture Day 40 | Quiz 3 and Quiz 4 (both sell GO GET IT, by invitation only since December 11) |
+| 3 | Day 5 | picture this | Quiz 3 and Quiz 4 (they sold GO GET IT to everybody) |
 
 **What changed in email 0:** the line about the 3 pm crash and the 3 AM replay is out, and so is "you sleep like a rock" (both sounded like health promises). The ending points to email 1. Everything else is yours, word for word.
 
@@ -312,11 +312,13 @@ P.S. Hit reply and tell me the one line in here that made you go "okay, that's M
 
 ---
 
-## Email 1 · Day 1 (the day after the quiz)
+**Two versions in one email:** everything after {% if contact.HD_PATH == "one" %} goes to the ones who want one on one, everything after {% else %} goes to everybody else.
+
+---
+
+## Email 1 · Day 1
 File: `email-1-now-what.html`  
-**Subject:** you found out your Human Design. now what??  
-**Preview line:** Please don't go and get another chart.  
-**The one ask:** click
+**Subject:** you found out your Human Design. now what??
 
 Hey {{ contact.FIRSTNAME | default:"girlfriend" }},
 
@@ -352,26 +354,37 @@ So please don't go and get another chart. You could TEACH the class by now, girl
 
 Here's something to do with it today. Catch ONE moment when you know exactly what you want to do and you start negotiating with yourself. Write down what the noise said, word for word. It's a lot less convincing on paper.
 
+{% if contact.HD_PATH == "one" %}
+
+And you told me how you want it. One on one, with somebody in there with you. That's GO GET IT. Twelve weeks, you and me, and every recording is made for nobody but you. One of my private 12-week clients said this:
+
+“How quickly this came to be surprised me the most. Twelve weeks ago some of this felt impossible.”
+
+[See what the twelve weeks are →](https://hannahorner.com/gogetit/)
+
+{% else %}
+
 Then there's the forty-day version, with me in there with you. It's hypnosis, not more Human Design, and it's called OUT OF MY WAY. One of my private 12-week clients said this about working with me one on one:
 
-> “It's the same ideas I've heard from therapists and books before, but now I believe it on a much deeper level.”
+“It's the same ideas I've heard from therapists and books before, but now I believe it on a much deeper level.”
 
-[See what the forty days are](https://hannahorner.com/outofmyway/)
+[See what the forty days are →](https://hannahorner.com/outofmyway/)
+
+{% endif %}
 
 Hanna
 
-*Small, at the bottom:* Already in OUT OF MY WAY? Then skip this one and go do today's card.
+Already in there with me? Then skip this one and go press play.
 
-*Bottom of every email:* You're getting this because you signed up for something free on hannahorner.com. Unsubscribe in one click, anytime. 68 Ventures Ltd, Springbank, Alberta, Canada
+You're getting this because you signed up for something free on hannahorner.com. [Unsubscribe]({{ unsubscribe }}) in one click, anytime.
 
+68 Ventures Ltd, Springbank, Alberta, Canada
 
 ---
 
 ## Email 2 · Day 3
 File: `email-2-i-sold-planners.html`  
-**Subject:** I sold planners  
-**Preview line:** And I couldn't follow my own plans.  
-**The one ask:** click
+**Subject:** I sold planners
 
 Hey {{ contact.FIRSTNAME | default:"girlfriend" }},
 
@@ -385,39 +398,73 @@ I get a thousand ideas a day, and I have never met a plan I couldn't make better
 
 More knowing was never going to do it. What did it was changing who I thought I was and what I believed I was capable of. That came first and the rest followed. And then one card on my phone every morning that tells me what to do, so I never have to wonder. Absolutely life-changing.
 
+{% if contact.HD_PATH == "one" %}
+
+So GO GET IT doesn't start with a plan. It starts with my questions, the kind that make grown women go very quiet. You answer them in your own time, and I record from YOUR words. Every week you check in and you get my voice back. There's nothing in there for you to improve until it's not the plan anymore. (I know you.)
+
+[Here's how the twelve weeks work →](https://hannahorner.com/gogetit/)
+
+{% else %}
+
 Those two things are what I put into OUT OF MY WAY. Hypnosis for the part of you that runs on autopilot, and one card a day for forty days. There's no planner in it for you to improve until it's not the plan anymore. (I know you.)
 
-[Here's how the forty days work](https://hannahorner.com/outofmyway/)
+[Here's how the forty days work →](https://hannahorner.com/outofmyway/)
+
+{% endif %}
 
 Hanna
 
-*Small, at the bottom:* Already in OUT OF MY WAY? Then skip this one and go do today's card.
+Already in there with me? Then skip this one and go press play.
 
-*Bottom of every email:* You're getting this because you signed up for something free on hannahorner.com. Unsubscribe in one click, anytime. 68 Ventures Ltd, Springbank, Alberta, Canada
+You're getting this because you signed up for something free on hannahorner.com. [Unsubscribe]({{ unsubscribe }}) in one click, anytime.
 
+68 Ventures Ltd, Springbank, Alberta, Canada
 
 ---
 
 ## Email 3 · Day 5
 File: `email-3-picture-day-40.html`  
-**Subject:** picture Day 40  
-**Preview line:** What you get, what it costs and who shouldn't buy it.  
-**The one ask:** click
+**Subject:** picture this
 
 Hey {{ contact.FIRSTNAME | default:"girlfriend" }},
+
+{% if contact.HD_PATH == "one" %}
+
+Picture week 12. The thing you were too embarrassed to write down in week one? You said it out loud this week. To someone who matters. And then you did the first thing about it.
+
+That's a picture and not a promise. It's what we work on in GO GET IT, one on one, and this is how:
+
+- Your own private room opens, and it starts with my questions. You answer in your own time, so there's no call to book.
+
+- You get seven hypnosis recordings, about 20 minutes each, made for nobody but you. You listen at least 3 times a week.
+
+- You check in every week, and I answer every single one with a voice note.
+
+- You can ask me anything in between, and I answer within two working days. The PRYMESTATE app is in there too, all 12 weeks.
+
+It's $3,000 CAD, or 3 payments of $1,000, every 4 weeks. There's a short application first. If it's a yes you book straight away. No sales calls. Ever.
+
+And if you want somebody to do it FOR you while you keep doing the same things, this isn't it. No hard feelings.
+
+{% else %}
 
 Picture Day 40. You wake up and you already know what today is for. No negotiating with yourself. The noise in your head is quiet, and when it does pipe up it's got nothing to hold onto. You said no to three things this week without writing a speech.
 
 That's a picture and not a promise. It's what we work on for forty days in OUT OF MY WAY, and this is how:
 
 - First you listen to my track and float out to December, and you get interviewed as the woman who already lived the year. About an hour and a half, once.
+
 - I turn what you said into a hypnosis recording made just for you. My real voice, your name in it.
+
 - Every day you get one card: which track, one question, one small thing to do. 10 to 20 minutes, with five new recordings I made for this.
+
 - You also get your Journal, a live group hypnosis session with me every month, and the PRYMESTATE app for all 40 days.
 
 It's $497 CAD, one payment, and Day 1 is the day you say yes. Play your tracks and tick your card for 40 days, and if you're not out of your own way by then I make you a second recording, on me.
 
 Two things you should know first. The interview runs in Claude and it's long, so you need a paid Claude plan (Pro or higher), and that isn't included. And if you want somebody to do it FOR you while you keep doing the same things, this isn't it. No hard feelings.
+
+{% endif %}
 
 {% if contact.HD_AUTHORITY == "Emotional" %}
 
@@ -433,12 +480,27 @@ Decide it the way you're built to decide. The page will still be there tomorrow.
 
 {% endif %}
 
-[See everything and say yes](https://hannahorner.com/outofmyway/)
+{% if contact.HD_PATH == "one" %}
+
+[Read it all and apply →](https://hannahorner.com/gogetit/)
+
+Rather start smaller? [OUT OF MY WAY](https://hannahorner.com/outofmyway/) is forty days and $497 CAD.
+
+{% else %}
+
+[See everything and say yes →](https://hannahorner.com/outofmyway/)
+
+Read all that and thought.... no Hanna, I want YOU in there with me? That's [GO GET IT](https://hannahorner.com/gogetit/), twelve weeks one on one, $3,000 CAD.
+
+{% endif %}
 
 If it's a no, that's fine too. My letter still lands every Monday.
 
 Hanna
 
-*Small, at the bottom:* Already in OUT OF MY WAY? Then skip this one and go do today's card.
+Already in there with me? Then skip this one and go press play.
 
-*Bottom of every email:* You're getting this because you signed up for something free on hannahorner.com. Unsubscribe in one click, anytime. 68 Ventures Ltd, Springbank, Alberta, Canada
+You're getting this because you signed up for something free on hannahorner.com. [Unsubscribe]({{ unsubscribe }}) in one click, anytime.
+
+68 Ventures Ltd, Springbank, Alberta, Canada
+

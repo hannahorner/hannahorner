@@ -12,7 +12,7 @@
 **Five she never does:** journey, empower, unlock, transform, self-care. (Also: babe, Tuesday, em-dashes, unexplained HER/SHE.)
 **Names and links, exact:** quiz https://hannahorner.com/design/ · page https://hannahorner.com/outofmyway/ · checkout https://prymestate.com/outofmyway/buy
 **The first line:** Get out of your own way.
-**One door:** result page and emails lead to OUT OF MY WAY only. GO GET IT is by invitation and is never linked.
+**Two rungs (Hanna, 31 Dec 2026):** the last quiz question sorts. One on one = GO GET IT first ($3,000 CAD, short application). Everybody else = OUT OF MY WAY first ($497 CAD). The other rung is always one small link. GO GET IT is open again, not by invitation.
 
 ## Three ways in (three strangers, played by the same Claude that wrote them: a filter, not proof)
 1. "You found out your Human Design. Now what??" The rushed one stops, and knows it's about what comes after. **KEEP, result page. In ad 1 it is "People find out their Human Design.... now what??" (changed 31 Dec, stage 7: an ad never tells the viewer something about themselves).**
