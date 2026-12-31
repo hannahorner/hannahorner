@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>you found out your Human Design. now what??</title></head>
+<body style="margin:0;padding:0;background:#F7F2EC;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Please don&#x27;t go and get another chart.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F7F2EC;"><tr><td align="center" style="padding:28px 14px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
+<tr><td style="padding:0 0 18px;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:26px;color:#2B1F21;">Hanna Horner</td></tr>
+<tr><td style="background:#FFFFFF;border-top:6px solid #F5DC86;border-radius:6px;padding:34px 30px 22px;">
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Hey {{ contact.FIRSTNAME | default:"girlfriend" }},</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">So now you know how you're built. You probably nodded at most of it. And then you closed the email and went.... okay, now what??</p>
+{% if contact.HD_TYPE == "Manifesting Generator" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">You know your gut is supposed to say yes before your head does. And this week your head will still say yes to something sensible.</p>
+{% elif contact.HD_TYPE == "Generator" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">You know you're supposed to wait for the uh-huh. And this week you'll still push something that never gave you one.</p>
+{% elif contact.HD_TYPE == "Projector" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">You know to wait for the invitation. And this week you'll still hand somebody the answer before they asked.</p>
+{% elif contact.HD_TYPE == "Manifestor" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">You know to tell people before you take off. And this week you'll still explain yourself afterwards.</p>
+{% elif contact.HD_TYPE == "Reflector" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">You know to take your time with the big ones. And this week you'll still answer the same day so nobody has to wait.</p>
+{% else %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">You know how you're built to decide. And this week you'll still decide something the old way.</p>
+{% endif %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">So please don't go and get another chart. You could TEACH the class by now, girlfriend. Knowing lives in your head. Doing it lives underneath, in the part of you that runs on autopilot, and nobody told that part about your Human Design.</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Here's something to do with it today. Catch ONE moment when you know exactly what you want to do and you start negotiating with yourself. Write down what the noise said, word for word. It's a lot less convincing on paper.</p>
+{% if contact.HD_PATH == "one" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">And you told me how you want it. One on one, with somebody in there with you. That's GO GET IT. Twelve weeks, you and me, and every recording is made for nobody but you. One of my private 12-week clients said this:</p>
+<blockquote style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;padding:2px 0 2px 16px;border-left:3px solid #F5DC86;">“How quickly this came to be surprised me the most. Twelve weeks ago some of this felt impossible.”</blockquote>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 24px;"><tr><td style="background:#D2694A;border-radius:999px;"><a href="https://hannahorner.com/gogetit/" style="display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#FFFFFF;text-decoration:none;">See what the twelve weeks are &rarr;</a></td></tr></table>
+{% else %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Then there's the forty-day version, with me in there with you. It's hypnosis, not more Human Design, and it's called OUT OF MY WAY. One of my private 12-week clients said this about working with me one on one:</p>
+<blockquote style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;padding:2px 0 2px 16px;border-left:3px solid #F5DC86;">“It's the same ideas I've heard from therapists and books before, but now I believe it on a much deeper level.”</blockquote>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 24px;"><tr><td style="background:#D2694A;border-radius:999px;"><a href="https://hannahorner.com/outofmyway/" style="display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#FFFFFF;text-decoration:none;">See what the forty days are &rarr;</a></td></tr></table>
+{% endif %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;margin-top:8px;font-size:22px;font-style:italic;">Hanna</p>
+</td></tr>
+<tr><td style="padding:22px 10px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#7A6A6C;">
+Already in there with me? Then skip this one and go press play.<br><br>
+You're getting this because you signed up for something free on hannahorner.com.<br>
+<a href="{{ unsubscribe }}" style="text-decoration:none;"><span style="color:#7A6A6C;text-decoration:underline;">Unsubscribe</span></a> in one click, anytime.<br>
+68 Ventures Ltd, Springbank, Alberta, Canada
+</td></tr></table></td></tr></table></body></html>

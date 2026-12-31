@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>picture this</title></head>
+<body style="margin:0;padding:0;background:#F7F2EC;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">What you get, what it costs and who it isn&#x27;t for.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F7F2EC;"><tr><td align="center" style="padding:28px 14px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
+<tr><td style="padding:0 0 18px;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:26px;color:#2B1F21;">Hanna Horner</td></tr>
+<tr><td style="background:#FFFFFF;border-top:6px solid #F5DC86;border-radius:6px;padding:34px 30px 22px;">
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Hey {{ contact.FIRSTNAME | default:"girlfriend" }},</p>
+{% if contact.HD_PATH == "one" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Picture week 12. The thing you were too embarrassed to write down in week one? You said it out loud this week. To someone who matters. And then you did the first thing about it.</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">That's a picture and not a promise. It's what we work on in GO GET IT, one on one, and this is how:</p>
+<ul style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;padding-left:22px;">
+<li style="margin:0 0 8px">Your own private room opens, and it starts with my questions. You answer in your own time, so there's no call to book.</li>
+<li style="margin:0 0 8px">You get seven hypnosis recordings, about 20 minutes each, made for nobody but you. You listen at least 3 times a week.</li>
+<li style="margin:0 0 8px">You check in every week, and I answer every single one with a voice note.</li>
+<li style="margin:0 0 8px">You can ask me anything in between, and I answer within two working days. The PRYMESTATE app is in there too, all 12 weeks.</li>
+</ul>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">It's $3,000 CAD, or 3 payments of $1,000, every 4 weeks. There's a short application first. If it's a yes you book straight away. No sales calls. Ever.</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">And if you want somebody to do it FOR you while you keep doing the same things, this isn't it. No hard feelings.</p>
+{% else %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Picture Day 40. You wake up and you already know what today is for. No negotiating with yourself. The noise in your head is quiet, and when it does pipe up it's got nothing to hold onto. You said no to three things this week without writing a speech.</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">That's a picture and not a promise. It's what we work on for forty days in OUT OF MY WAY, and this is how:</p>
+<ul style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;padding-left:22px;">
+<li style="margin:0 0 8px">First you listen to my track and float out to December, and you get interviewed as the woman who already lived the year. About an hour and a half, once.</li>
+<li style="margin:0 0 8px">I turn what you said into a hypnosis recording made just for you. My real voice, your name in it.</li>
+<li style="margin:0 0 8px">Every day you get one card: which track, one question, one small thing to do. 10 to 20 minutes, with five new recordings I made for this.</li>
+<li style="margin:0 0 8px">You also get your Journal, a live group hypnosis session with me every month, and the PRYMESTATE app for all 40 days.</li>
+</ul>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">It's $497 CAD, one payment, and Day 1 is the day you say yes. Play your tracks and tick your card for 40 days, and if you're not out of your own way by then I make you a second recording, on me.</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Two things you should know first. The interview runs in Claude and it's long, so you need a paid Claude plan (Pro or higher), and that isn't included. And if you want somebody to do it FOR you while you keep doing the same things, this isn't it. No hard feelings.</p>
+{% endif %}
+{% if contact.HD_AUTHORITY == "Emotional" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Your result said never decide at the high or the low. So sleep on it. The page will still be there tomorrow.</p>
+{% elif contact.HD_AUTHORITY == "Lunar" %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Your result said take about a month with the big ones. So take it. The page will still be there.</p>
+{% else %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Decide it the way you're built to decide. The page will still be there tomorrow.</p>
+{% endif %}
+{% if contact.HD_PATH == "one" %}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 24px;"><tr><td style="background:#D2694A;border-radius:999px;"><a href="https://hannahorner.com/gogetit/" style="display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#FFFFFF;text-decoration:none;">Read it all and apply &rarr;</a></td></tr></table>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Rather start smaller? <a href="https://hannahorner.com/outofmyway/" style="color:#B4502F">OUT OF MY WAY</a> is forty days and $497 CAD.</p>
+{% else %}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 24px;"><tr><td style="background:#D2694A;border-radius:999px;"><a href="https://hannahorner.com/outofmyway/" style="display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#FFFFFF;text-decoration:none;">See everything and say yes &rarr;</a></td></tr></table>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">Read all that and thought.... no Hanna, I want YOU in there with me? That's <a href="https://hannahorner.com/gogetit/" style="color:#B4502F">GO GET IT</a>, twelve weeks one on one, $3,000 CAD.</p>
+{% endif %}
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;">If it's a no, that's fine too. My letter still lands every Monday.</p>
+<p style="margin:0 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#2B1F21;margin-top:8px;font-size:22px;font-style:italic;">Hanna</p>
+</td></tr>
+<tr><td style="padding:22px 10px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#7A6A6C;">
+Already in there with me? Then skip this one and go press play.<br><br>
+You're getting this because you signed up for something free on hannahorner.com.<br>
+<a href="{{ unsubscribe }}" style="text-decoration:none;"><span style="color:#7A6A6C;text-decoration:underline;">Unsubscribe</span></a> in one click, anytime.<br>
+68 Ventures Ltd, Springbank, Alberta, Canada
+</td></tr></table></td></tr></table></body></html>
