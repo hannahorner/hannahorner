@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>picture Day 40</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">What you get, what it costs and who shouldn&#x27;t buy it.</div>
+<div style="max-width:600px;margin:0 auto;padding:24px 20px;font-family:Arial,Helvetica,sans-serif;color:#3A2A2C;text-align:left">
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Hey {{ contact.FIRSTNAME | default:"girlfriend" }},</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Picture Day 40. You wake up and you already know what today is for. No negotiating with yourself. The noise in your head is quiet, and when it does pipe up it's got nothing to hold onto. You said no to three things this week without writing a speech.</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">That's a picture and not a promise. It's what we work on for forty days in OUT OF MY WAY, and this is how:</p>
+<ul style="font-size:17px;line-height:1.65;margin:0 0 16px;padding-left:22px">
+<li style="margin:0 0 8px">First you listen to my track and float out to December, and you get interviewed as the woman who already lived the year. About an hour and a half, once.</li>
+<li style="margin:0 0 8px">I turn what you said into a hypnosis recording made just for you. My real voice, your name in it.</li>
+<li style="margin:0 0 8px">Every day you get one card: which track, one question, one small thing to do. 10 to 20 minutes, with five new recordings I made for this.</li>
+<li style="margin:0 0 8px">You also get your Journal, a live group hypnosis session with me every month, and the PRYMESTATE app for all 40 days.</li>
+</ul>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">It's $497 CAD, one payment, and Day 1 is the day you say yes. Play your tracks and tick your card for 40 days, and if you're not out of your own way by then I make you a second recording, on me.</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Two things you should know first. The interview runs in Claude and it's long, so you need a paid Claude plan (Pro or higher), and that isn't included. And if you want somebody to do it FOR you while you keep doing the same things, this isn't it. No hard feelings.</p>
+{% if contact.HD_AUTHORITY == "Emotional" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Your result said never decide at the high or the low. So sleep on it. The page will still be there tomorrow.</p>
+{% elif contact.HD_AUTHORITY == "Lunar" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Your result said take about a month with the big ones. So take it. The page will still be there.</p>
+{% else %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Decide it the way you're built to decide. The page will still be there tomorrow.</p>
+{% endif %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px"><a href="https://hannahorner.com/outofmyway/" style="color:#1E6B67;font-weight:bold;font-size:18px">See everything and say yes →</a></p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">If it's a no, that's fine too. My letter still lands every Monday.</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Hanna</p>
+<p style="font-size:13px;line-height:1.6;color:#6A5652;margin:36px 0 0;padding-top:16px;border-top:1px solid #EDE3D7">Already in OUT OF MY WAY? Then skip this one and go do today's card.<br><br>You're getting this because you signed up for something free on hannahorner.com. <a href="{{ unsubscribe }}" style="color:#6A5652">Unsubscribe</a> in one click, anytime.<br>68 Ventures Ltd, Springbank, Alberta, Canada</p>
+</div></body></html>

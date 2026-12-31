@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>you found out your Human Design. now what??</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">Please don&#x27;t go and get another chart.</div>
+<div style="max-width:600px;margin:0 auto;padding:24px 20px;font-family:Arial,Helvetica,sans-serif;color:#3A2A2C;text-align:left">
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Hey {{ contact.FIRSTNAME | default:"girlfriend" }},</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">So now you know how you're built. You probably nodded at most of it. And then you closed the email and went.... okay, now what??</p>
+{% if contact.HD_TYPE == "Manifesting Generator" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You know your gut is supposed to say yes before your head does. And this week your head will still say yes to something sensible.</p>
+{% elif contact.HD_TYPE == "Generator" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You know you're supposed to wait for the uh-huh. And this week you'll still push something that never gave you one.</p>
+{% elif contact.HD_TYPE == "Projector" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You know to wait for the invitation. And this week you'll still hand somebody the answer before they asked.</p>
+{% elif contact.HD_TYPE == "Manifestor" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You know to tell people before you take off. And this week you'll still explain yourself afterwards.</p>
+{% elif contact.HD_TYPE == "Reflector" %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You know to take your time with the big ones. And this week you'll still answer the same day so nobody has to wait.</p>
+{% else %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You know how you're built to decide. And this week you'll still decide something the old way.</p>
+{% endif %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">So please don't go and get another chart. You could TEACH the class by now, girlfriend. Knowing lives in your head. Doing it lives underneath, in the part of you that runs on autopilot, and nobody told that part about your Human Design.</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Here's something to do with it today. Catch ONE moment when you know exactly what you want to do and you start negotiating with yourself. Write down what the noise said, word for word. It's a lot less convincing on paper.</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Then there's the forty-day version, with me in there with you. It's hypnosis, not more Human Design, and it's called OUT OF MY WAY. One of my private 12-week clients said this about working with me one on one:</p>
+<blockquote style="font-size:17px;line-height:1.65;margin:0 0 16px;padding:2px 0 2px 16px;border-left:3px solid #5CC2BD">“It's the same ideas I've heard from therapists and books before, but now I believe it on a much deeper level.”</blockquote>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px"><a href="https://hannahorner.com/outofmyway/" style="color:#1E6B67;font-weight:bold;font-size:18px">See what the forty days are →</a></p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Hanna</p>
+<p style="font-size:13px;line-height:1.6;color:#6A5652;margin:36px 0 0;padding-top:16px;border-top:1px solid #EDE3D7">Already in OUT OF MY WAY? Then skip this one and go do today's card.<br><br>You're getting this because you signed up for something free on hannahorner.com. <a href="{{ unsubscribe }}" style="color:#6A5652">Unsubscribe</a> in one click, anytime.<br>68 Ventures Ltd, Springbank, Alberta, Canada</p>
+</div></body></html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Your brain, explained (keep this one)</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">Your type, how you decide, your profile and where you&#x27;re stuck.</div>
+<div style="max-width:600px;margin:0 auto;padding:24px 20px;font-family:Arial,Helvetica,sans-serif;color:#3A2A2C;text-align:left">
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Hey {{ contact.FIRSTNAME | default:"girlfriend" }},</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Here's your whole result in one place, so you never have to take the quiz again to remember it. Save this one ⭐</p>
+{% if contact.HD_TYPE == "Manifesting Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">You're a Manifesting Generator.</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Built to respond, then move fast. Your strategy: wait to respond, then inform.</p>
+{% elif contact.HD_TYPE == "Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">You're a Generator.</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Built for mastery. Your strategy: wait to respond.</p>
+{% elif contact.HD_TYPE == "Projector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">You're a Projector.</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Built to guide. Your strategy: wait for the invitation.</p>
+{% elif contact.HD_TYPE == "Manifestor" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">You're a Manifestor.</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Built to start things. Your strategy: inform before you act.</p>
+{% elif contact.HD_TYPE == "Reflector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">You're a Reflector.</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Built to reflect. Your strategy: wait about a month (a lunar cycle) for big decisions.</p>
+{% else %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Your type didn't make it into this email, so <a href="https://hannahorner.com/design/" style="color:#1E6B67;font-weight:bold">take the quiz again</a> and the whole thing comes through.</p>
+{% endif %}{% if contact.HD_TYPE == "Manifesting Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Why your plans never stick (or why you burn out)</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Your plans never stick because they were never meant to stay the same. You see the shortcut, skip the steps you don't need and get there anyway. The trouble starts when you say yes with your HEAD. Then you drag yourself through things your gut said no to weeks ago, and everyone calls it a discipline problem. It isn't.</p>
+{% elif contact.HD_TYPE == "Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Why your plans never stick (or why you burn out)</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You were never built to chase. When you push things into happening by force, you end up stuck in the frustration of a life you said yes to with your head. Your power comes from what you respond to, and from going deep on it until you're the one people come to.</p>
+{% elif contact.HD_TYPE == "Projector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Why your plans never stick (or why you burn out)</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You see how people and systems could work better, often before anyone else notices a problem. Burnout comes from trying to keep up with the people around you, and bitterness from offering your gift before anyone asked for it. That was never a you problem.</p>
+{% elif contact.HD_TYPE == "Manifestor" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Why your plans never stick (or why you burn out)</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You get an urge and you make it happen, without waiting for permission. The pushback you keep hitting isn't because you're too much. It's because the people around you were caught by surprise.</p>
+{% elif contact.HD_TYPE == "Reflector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Why your plans never stick (or why you burn out)</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You take in everything: the people, the room, the mood of a whole place. Feeling different on different days isn't inconsistency, it's the design. Disappointment comes from being rushed into decisions and from staying in places that don't feel right.</p>
+{% else %}{% endif %}{% if contact.HD_AUTHORITY == "Emotional" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Emotional</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Never decide at the high or the low. Ride the wave: sleep on it, sometimes more than once. Your clarity comes over time, not in the moment, and when it comes it's calm.</p>
+{% elif contact.HD_AUTHORITY == "Sacral" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Sacral</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Your gut answers in the moment with a sound, uh-huh or uh-uh. Ask yourself yes or no questions out loud and listen to your body before your head joins in.</p>
+{% elif contact.HD_AUTHORITY == "Splenic" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Splenic</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">A quiet, instant knowing that only speaks once. Trust the first hit. It won't repeat itself.</p>
+{% elif contact.HD_AUTHORITY == "Ego" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Ego</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Ask: do I actually WANT this, and will I put my heart into it? If your willpower isn't in it, it's a no.</p>
+{% elif contact.HD_AUTHORITY == "Self-Projected" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Self-Projected</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Talk it out and listen to what you say. Your truth shows up in your own voice.</p>
+{% elif contact.HD_AUTHORITY == "Mental (outer authority)" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Mental</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Talk it through with a few people you trust, in places that feel right. You're not asking for their advice, you're hearing yourself think.</p>
+{% elif contact.HD_AUTHORITY == "Lunar" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you're built to decide: Lunar</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Give big decisions about a month and notice how they feel on different days.</p>
+{% else %}{% endif %}{% if contact.HD_TYPE == "Manifesting Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How to run your day</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Let things come to you, then respond: an idea, a request, a message. If your gut lights up, go all in and go fast. Tell the people it affects before you take off, one sentence is enough. Several things at once is fine. Pivoting is fine. Not finishing what stopped lighting you up is fine. Work in bursts, and stop when the energy is spent.</p>
+{% elif contact.HD_TYPE == "Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How to run your day</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Let life bring things to you, then check your gut: "uh-huh" or "uh-uh". Go all in on the uh-huhs. Use your energy up every day on work you love. Quit the "shoulds" one at a time.</p>
+{% elif contact.HD_TYPE == "Projector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How to run your day</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Wait for the invitation for the big things: the client, the role, the relationship. Work in focused bursts on the people who recognize you, then rest before you're exhausted, not after. Rest is how your gift stays sharp.</p>
+{% elif contact.HD_TYPE == "Manifestor" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How to run your day</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Before you act, inform: "I'm doing this." Not asking, telling. Watch the resistance melt. Work in big bursts when the urge is there, then rest properly until the next one comes.</p>
+{% elif contact.HD_TYPE == "Reflector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How to run your day</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Choose your environment like your life depends on it, because your energy does. Give big decisions time, about a month, and talk them through with people you trust to hear yourself think.</p>
+{% else %}{% endif %}{% if contact.HD_PROFILE == "1/3" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 1/3</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Investigator and experimenter. You need the foundation before you trust anything, so you research it to the bone. Then you test it in real life, and the things that don't work are data, not failures. Your confidence comes from KNOWING.</p>
+{% elif contact.HD_PROFILE == "1/4" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 1/4</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Investigator and networker. You research until you're sure, then your opportunities come through the people who already know you. Your next client is far more likely a friend of a friend than a stranger.</p>
+{% elif contact.HD_PROFILE == "2/4" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 2/4</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Natural and networker. You're good at things without knowing why, and you need your alone time to stay that way. Then your people call you out of hiding. Let them.</p>
+{% elif contact.HD_PROFILE == "2/5" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 2/5</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Natural and fixer. You need time alone to recharge, and people keep pulling you out because they see you as the one who can fix it. Say yes to the calls that light you up, not to all of them.</p>
+{% elif contact.HD_PROFILE == "3/5" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 3/5</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Experimenter and fixer. You learn by doing, by bumping into things and finding out what doesn't work. That isn't failing, it's your research. And people look at you as the one with the practical answer when things go sideways. Bonus: you're very good at it.</p>
+{% elif contact.HD_PROFILE == "3/6" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 3/6</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Experimenter and role model. The first chapter of your life is trial and error, then you step back, watch and get wise about it, and later people look to you as the one who's lived it. Every bumpy thing counts.</p>
+{% elif contact.HD_PROFILE == "4/6" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 4/6</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Networker and role model. Your life runs through your relationships, so everything good comes through people. Over time you become the example others quietly copy.</p>
+{% elif contact.HD_PROFILE == "4/1" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 4/1</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Networker with a fixed foundation. You know what you're about and you don't bend to fit in. Your people find you because you stay exactly who you are.</p>
+{% elif contact.HD_PROFILE == "5/1" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 5/1</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Fixer and investigator. People expect you to have the answer, and you usually do, because you've done the homework. Keep the foundation solid and the projection works FOR you.</p>
+{% elif contact.HD_PROFILE == "5/2" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 5/2</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Fixer and natural. People call you in for the practical solution, and you need real alone time between rescues. Protect it like a client meeting.</p>
+{% elif contact.HD_PROFILE == "6/2" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 6/2</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Role model and natural. You live your life in chapters: learning the hard way, stepping back to see the bigger picture, then becoming the living example. You're good at things without trying, and you need your quiet.</p>
+{% elif contact.HD_PROFILE == "6/3" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Your profile: 6/3</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Role model with an experimental streak. You're becoming the example, and you still learn by trying things. The mistakes are part of what makes you trustworthy.</p>
+{% else %}{% endif %}{% if contact.HD_STUCK == "My business" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Where you're stuck</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">In your business: build it around how YOU are built, not how the guru on Instagram is built. The strategy above is your sales strategy too.</p>
+{% elif contact.HD_STUCK == "My body and my energy" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Where you're stuck</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">In your body and energy: look at what you spend it on before you look for more of it. Go back to "How to run your day" and pick ONE thing from there to do your way tomorrow.</p>
+{% elif contact.HD_STUCK == "A big decision" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Where you're stuck</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">On your big decision: use your authority above, not your list of pros and cons. Your head is brilliant at many things. Deciding isn't one of them.</p>
+{% elif contact.HD_STUCK == "All of it, if I'm honest" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">Where you're stuck</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Everywhere? Start with one thing: the next decision you have to make, made your way. Then the next one.</p>
+{% else %}{% endif %}{% if contact.HD_TYPE == "Manifesting Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you'll know</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You're off track when you feel <b>frustration and anger</b>. You're on track when you feel <b>satisfaction and peace</b>. That feeling is your compass, so check it daily.</p>
+{% elif contact.HD_TYPE == "Generator" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you'll know</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You're off track when you feel <b>frustration</b>. You're on track when you feel <b>satisfaction</b>. That feeling is your compass, so check it daily.</p>
+{% elif contact.HD_TYPE == "Projector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you'll know</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You're off track when you feel <b>bitterness</b>. You're on track when you feel <b>success</b>. That feeling is your compass, so check it daily.</p>
+{% elif contact.HD_TYPE == "Manifestor" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you'll know</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You're off track when you feel <b>anger</b>. You're on track when you feel <b>peace</b>. That feeling is your compass, so check it daily.</p>
+{% elif contact.HD_TYPE == "Reflector" %}
+<h2 style="font-size:20px;line-height:1.3;margin:28px 0 8px">How you'll know</h2>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">You're off track when you feel <b>disappointment</b>. You're on track when you feel <b>surprise and delight</b>. That feeling is your compass, so check it daily.</p>
+{% else %}{% endif %}
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">And every Monday you get my letter with Your Week, By Design in it. Not a horoscope. What your design means for the week ahead: what to decide now and what to sleep on, where your time goes, and how you'll probably feel. <a href="https://hannahorner.com/notebook/your-week-by-design/" style="color:#1E6B67;font-weight:bold">Read this week's</a></p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Tomorrow I'll write about the question everybody has after this one. Okay, and now what??</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">Hanna</p>
+<p style="font-size:17px;line-height:1.65;margin:0 0 16px">P.S. Hit reply and tell me the one line in here that made you go "okay, that's ME" 😂</p>
+<p style="font-size:13px;line-height:1.6;color:#6A5652;margin:36px 0 0;padding-top:16px;border-top:1px solid #EDE3D7">You're getting this because you signed up for something free on hannahorner.com. <a href="{{ unsubscribe }}" style="color:#6A5652">Unsubscribe</a> in one click, anytime.<br>68 Ventures Ltd, Springbank, Alberta, Canada</p>
+</div></body></html>
